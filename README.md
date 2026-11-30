@@ -1,11 +1,29 @@
+<!-- Profile README voor Timba1329 -->
 
-# Hello, World! 👋
+<div align="center">
 
-Welcome to my digital universe. I'm **Tim Mestrum**, a back-end developer with a passion for creating clean, efficient, and impactful digital solutions. I thrive at the intersection of creativity and technology, continuously striving to grow both technically and as a leader.
+<img src="https://capsule-render.vercel.app/api?type=waving&height=240&color=0:FF2D20,50:777BB4,100:3776AB&text=Tim%20Mestrum&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=Back-End%20Developer%20%7C%20Laravel&descSize=22&descAlignY=58&animation=fadeIn" alt="Tim Mestrum header" width="100%" />
 
-## About Me
+<a href="https://github.com/Timba1329">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=FF2D20&center=true&vCenter=true&width=720&height=50&lines=Hello%2C+World!+%F0%9F%91%8B;Back-End+Developer+%7C+Laravel+%26+PHP;Building+tools+for+real+user+impact;Mentoring+teams+%26+growing+as+a+leader" alt="Typing animation" />
+</a>
 
-I focus on back-end development and Laravel to craft efficient and impactful solutions. Beyond coding, I enjoy mentoring teams, managing workflows, and delivering meaningful user experiences. Here's a quick snapshot:
+<br/>
+
+<a href="https://www.linkedin.com/in/tim-mestrum-058512225/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:tim.mestrum@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://discord.com/users/457180037679153162"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+<img src="https://komarev.com/ghpvc/?username=Timba1329&label=Profile%20views&color=FF2D20&style=for-the-badge" alt="Profile views" />
+
+</div>
+
+---
+
+## 👋 About Me
+
+I'm **Tim Mestrum**, a back-end developer with a passion for creating clean, efficient, and impactful digital solutions. I thrive at the intersection of creativity and technology, and I keep growing both technically and as a leader.
+
+My focus is **back-end development with Laravel**. Beyond coding, I enjoy mentoring teams, managing workflows, and delivering meaningful user experiences.
 
 ```json
 {
@@ -17,26 +35,109 @@ I focus on back-end development and Laravel to craft efficient and impactful sol
 }
 ```
 
-## 🛠️ Skills
+### 🎯 Right now
 
-- **Languages**: PHP, HTML, CSS, JavaScript, SQL, Python, C#
-- **Frameworks**: Laravel, Tailwind CSS
-- **Tools**: Git, Docker, MySQL, PHPstorm
+- 🔭 Deepening my **Laravel** expertise
+- 🛠️ Building tools that make a real difference for their users
+- 🌱 Growing as a **team lead**: mentoring, workflows, collaboration
+- 🤝 Open to **new opportunities, freelance projects and collaborations**
+
+---
+
+## 🛠️ Tech Stack
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=php,js,html,css,py,cs&perline=6" alt="Languages" />
+
+**Frameworks & Databases**
+
+<img src="https://skillicons.dev/icons?i=laravel,tailwind,mysql&perline=3" alt="Frameworks and databases" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=git,docker,phpstorm&perline=3" alt="Tools" />
+
+</div>
+
+---
 
 ## 🚀 Projects
 
-Here are some of the projects I've built:
+> 🔒 These projects are currently private. Here's a look at what I've been building.
 
-- **Ticket System**: A customizable and efficient ticketing system to streamline issue management.
-- **DartScores App**: An engaging dart scoring app offering live score updates and detailed player statistics.
-- **Hearing Test**: A tailored web application for conducting and analyzing hearing tests.
-- **Portfolio Websites**: Elegant and responsive portfolio websites to showcase professional achievements.
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/ticket-system.svg" alt="Ticket System" />
+      <br/><b>🎫 Ticket System</b><br/>
+      A customizable and efficient ticketing system to streamline issue management.
+      <!-- Voeg hier je tech-badges toe, bv: <br/><img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> -->
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/dartscores.svg" alt="DartScores App" />
+      <br/><b>🎯 DartScores App</b><br/>
+      An engaging dart scoring app with live score updates and detailed player statistics.
+      <!-- Tech-badges -->
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/hearing-test.svg" alt="Hearing Test" />
+      <br/><b>👂 Hearing Test</b><br/>
+      A tailored web application for conducting and analyzing hearing tests.
+      <!-- Tech-badges -->
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/portfolio-websites.svg" alt="Portfolio Websites" />
+      <br/><b>🌐 Portfolio Websites</b><br/>
+      Elegant and responsive portfolio websites to showcase professional achievements.
+      <!-- Tech-badges -->
+    </td>
+  </tr>
+</table>
 
-*Note: These projects are currently private.*
+---
 
-## 🌐 Connect with Me
+## 📊 GitHub Stats
 
-- [LinkedIn](https://www.linkedin.com/in/tim-mestrum-058512225/)
-- [Discord](https://discord.com/users/457180037679153162)
+<div align="center">
 
-Feel free to reach out via email at [tim.mestrum@gmail.com](mailto:tim.mestrum@gmail.com).
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Timba1329&show_icons=true&count_private=true&bg_color=0D1117&title_color=FF2D20&icon_color=777BB4&text_color=C9D1D9&border_color=30363D" alt="GitHub stats" />
+<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Timba1329&layout=compact&langs_count=8&bg_color=0D1117&title_color=FF2D20&text_color=C9D1D9&border_color=30363D" alt="Top languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Timba1329&background=0D1117&ring=FF2D20&fire=F7DF1E&currStreakLabel=C9D1D9&sideLabels=C9D1D9&currStreakNum=C9D1D9&sideNums=C9D1D9&dates=8B949E&stroke=30363D&border=30363D" alt="GitHub streak" />
+
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Timba1329/Timba1329/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Timba1329/Timba1329/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/Timba1329/Timba1329/output/github-snake.svg" />
+</picture>
+</div>
+
+---
+
+## 🤝 Let's Connect
+
+Whether it's a project, a collaboration, a freelance opportunity, or just talking Laravel: feel free to reach out.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/tim-mestrum-058512225/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:tim.mestrum@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://discord.com/users/457180037679153162"><img src="https://img.shields.io/badge/Discord-Chat-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:FF2D20,50:777BB4,100:3776AB&section=footer" alt="Footer" width="100%" />
+
+</div>

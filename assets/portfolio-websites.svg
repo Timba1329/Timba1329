@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#1a1a2e"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#777BB4"/><stop offset="1" stop-color="#b9bcf0"/></linearGradient>
+</defs>
+<rect width="800" height="450" rx="18" fill="url(#bg)"/>
+<rect x="0.5" y="0.5" width="799" height="449" rx="18" fill="none" stroke="#777BB4" stroke-opacity="0.4"/>
+<rect x="40" y="36" width="720" height="300" rx="12" fill="#161b22" stroke="#30363d"/>
+<circle cx="64" cy="56" r="6" fill="#ff5f56"/><circle cx="84" cy="56" r="6" fill="#ffbd2e"/><circle cx="104" cy="56" r="6" fill="#27c93f"/>
+<g transform="translate(40,76)"><rect x="20" y="14" width="680" height="232" rx="10" fill="#0d1117" stroke="#30363d"/><circle cx="44" cy="38" r="9" fill="url(#ac)"/><rect x="470" y="34" width="40" height="7" rx="3.5" fill="#30363d"/><rect x="526" y="34" width="40" height="7" rx="3.5" fill="#30363d"/><rect x="582" y="34" width="40" height="7" rx="3.5" fill="#30363d"/><rect x="638" y="34" width="40" height="7" rx="3.5" fill="#30363d"/><rect x="44" y="76" width="300" height="20" rx="6" fill="url(#ac)"/><rect x="44" y="106" width="220" height="14" rx="5" fill="#30363d"/><rect x="44" y="132" width="280" height="6" rx="3" fill="#30363d"/><rect x="44" y="144" width="280" height="6" rx="3" fill="#30363d"/><rect x="44" y="156" width="168.0" height="6" rx="3" fill="#30363d"/><rect x="44" y="176" width="110" height="30" rx="15" fill="#777BB4"/><rect x="164" y="176" width="110" height="30" rx="15" fill="none" stroke="#30363d"/><circle cx="560" cy="130" r="62" fill="url(#ac)" fill-opacity="0.25"/><circle cx="560" cy="130" r="44" fill="url(#ac)"/><circle cx="560" cy="120" r="14" fill="#0d1117" fill-opacity=".55"/><path d="M532 160 q28 -34 56 0" fill="#0d1117" fill-opacity=".55"/></g>
+<rect x="48" y="360" width="64" height="5" rx="2.5" fill="url(#ac)"/>
+<text x="48" y="398" font-size="32" font-weight="700" fill="#ffffff">Portfolio Websites</text>
+<text x="48" y="424" font-size="16" fill="#8b949e">Responsive sites that showcase professional work</text>
+</svg>
