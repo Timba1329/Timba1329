@@ -61,12 +61,7 @@ My focus is **back-end development with Laravel**. Beyond coding, I enjoy mentor
 
 <img src="https://skillicons.dev/icons?i=git,docker,phpstorm,pycharm,androidstudio&perline=5" alt="Tools" />
 <br/>
-<img src="assets/icons/rustrover.jpg" width="48" height="48" alt="RustRover" title="RustRover" />
-<img src="assets/icons/gitrustle.png" width="48" height="48" alt="Git-Rustle" title="Git-Rustle" />
-<img src="assets/icons/gitextensions.png" width="48" height="48" alt="Git Extensions" title="Git Extensions" />
-<img src="assets/icons/heidisql.jpg" width="48" height="48" alt="HeidiSQL" title="HeidiSQL" />
-<img src="assets/icons/datagrip.jpg" width="48" height="48" alt="DataGrip" title="DataGrip" />
-<img src="assets/icons/laragon.jpg" width="48" height="48" alt="Laragon" title="Laragon" />
+<img src="assets/icons/tools-extra.png" width="338" alt="RustRover, Git-Rustle, Git Extensions, HeidiSQL, DataGrip, Laragon" />
 
 </div>
 
