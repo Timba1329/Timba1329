@@ -60,14 +60,12 @@ My focus is **back-end development with Laravel**. Beyond coding, I enjoy mentor
 **Tools**
 
 <img src="https://skillicons.dev/icons?i=git,docker,phpstorm,pycharm,androidstudio&perline=5" alt="Tools" />
-
 <br/>
-
-<img src="https://img.shields.io/badge/Git--Rustle-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Git-Rustle" />
-<img src="https://img.shields.io/badge/RustRover-000000?style=for-the-badge&logo=rust&logoColor=white" alt="RustRover" />
-<img src="https://img.shields.io/badge/Git%20Extensions-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git Extensions" />
-<img src="https://img.shields.io/badge/HeidiSQL-1E5A8C?style=for-the-badge&logo=mariadb&logoColor=white" alt="HeidiSQL" />
-<img src="https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge" alt="Laragon" />
+<img src="assets/icons/rustrover.svg" width="48" height="48" alt="RustRover" title="RustRover" />
+<img src="assets/icons/gitrustle.svg" width="48" height="48" alt="Git-Rustle" title="Git-Rustle" />
+<img src="assets/icons/gitextensions.svg" width="48" height="48" alt="Git Extensions" title="Git Extensions" />
+<img src="assets/icons/heidisql.svg" width="48" height="48" alt="HeidiSQL" title="HeidiSQL" />
+<img src="assets/icons/laragon.svg" width="48" height="48" alt="Laragon" title="Laragon" />
 
 </div>
 
