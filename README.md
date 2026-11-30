@@ -23,17 +23,11 @@
 
 I'm **Tim Mestrum**, a back-end developer with a passion for creating clean, efficient, and impactful digital solutions. I thrive at the intersection of creativity and technology, and I keep growing both technically and as a leader.
 
-My focus is **back-end development with Laravel**. Beyond coding, I enjoy mentoring teams, managing workflows, and delivering meaningful user experiences.
+My focus is **back-end development with Laravel**, and lately I'm building in **Rust**. Beyond coding, I enjoy mentoring teams, managing workflows, and delivering meaningful user experiences.
 
-```json
-{
-  "name": "Tim Mestrum",
-  "role": "Software Developer (Back-End Focus)",
-  "skills": ["PHP", "HTML", "CSS", "JavaScript", "Tailwind", "Laravel", "SQL", "Python", "C#"],
-  "passions": ["Improving my skills in Laravel", "Building tools for user impact", "Team leadership"],
-  "contact": "tim.mestrum@gmail.com"
-}
-```
+<div align="center">
+<img src="assets/about-card.svg" alt="Tim Mestrum snapshot" />
+</div>
 
 ### 🎯 Right now
 

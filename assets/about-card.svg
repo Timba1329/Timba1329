@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="334" viewBox="0 0 800 334" font-family="Consolas,Menlo,monospace" font-size="14">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#FF2D20"/><stop offset=".5" stop-color="#777BB4"/><stop offset="1" stop-color="#3776AB"/></linearGradient></defs>
+<rect x="1" y="1" width="798" height="332" rx="12" fill="#0D1117" stroke="#30363D"/>
+<path d="M1 13a12 12 0 0 1 12-12h774a12 12 0 0 1 12 12v31H1z" fill="#161B22"/>
+<circle cx="24" cy="22" r="6" fill="#FF5F56"/><circle cx="46" cy="22" r="6" fill="#FFBD2E"/><circle cx="68" cy="22" r="6" fill="#27C93F"/>
+<text x="410.0" y="27" text-anchor="middle" fill="#8B949E" font-size="13">tim.json</text>
+<rect x="1" y="43" width="798" height="3" fill="url(#g)"/>
+<text x="28" y="76" fill="#C9D1D9">{</text>
+<text x="52" y="106"><tspan fill="#7EE787">"name"</tspan><tspan fill="#C9D1D9">: </tspan><tspan fill="#A5D6FF">"Tim Mestrum"</tspan><tspan fill="#C9D1D9">,</tspan></text>
+<text x="52" y="136"><tspan fill="#7EE787">"role"</tspan><tspan fill="#C9D1D9">: </tspan><tspan fill="#A5D6FF">"Software Developer (Back-End Focus)"</tspan><tspan fill="#C9D1D9">,</tspan></text>
+<text x="52" y="166"><tspan fill="#7EE787">"currentlyBuilding"</tspan><tspan fill="#C9D1D9">: </tspan><tspan fill="#A5D6FF">["Git-Rustle", "Redline"]</tspan><tspan fill="#C9D1D9">,</tspan></text>
+<text x="52" y="196"><tspan fill="#7EE787">"languages"</tspan><tspan fill="#C9D1D9">: </tspan><tspan fill="#A5D6FF">["Rust", "PHP", "JavaScript", "Dart", "Python", "C#", "SQL"]</tspan><tspan fill="#C9D1D9">,</tspan></text>
+<text x="52" y="226"><tspan fill="#7EE787">"frameworks"</tspan><tspan fill="#C9D1D9">: </tspan><tspan fill="#A5D6FF">["Laravel", "Filament", "Tailwind", "Flutter"]</tspan><tspan fill="#C9D1D9">,</tspan></text>
+<text x="52" y="256"><tspan fill="#7EE787">"passions"</tspan><tspan fill="#C9D1D9">: </tspan><tspan fill="#A5D6FF">["Rust", "Laravel", "Building tools", "Team leadership"]</tspan><tspan fill="#C9D1D9">,</tspan></text>
+<text x="52" y="286"><tspan fill="#7EE787">"contact"</tspan><tspan fill="#C9D1D9">: </tspan><tspan fill="#A5D6FF">"tim.mestrum@gmail.com"</tspan><tspan fill="#C9D1D9"></tspan></text>
+<text x="28" y="316" fill="#C9D1D9">}</text></svg>
