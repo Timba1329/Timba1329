@@ -37,9 +37,10 @@ My focus is **back-end development with Laravel**. Beyond coding, I enjoy mentor
 
 ### 🎯 Right now
 
-- 🔭 Deepening my **Laravel** expertise
-- 🛠️ Building tools that make a real difference for their users
-- 🌱 Growing as a **team lead**: mentoring, workflows, collaboration
+- 🦀 Learning and building in **Rust**: [Git-Rustle](https://github.com/Timba1329/Git-Rustle) and **Redline**, a 3D racing/drifting game
+- 🟨 Broadening my **JavaScript** with several side projects
+- 🎯 Built **Android apps with Dart**
+- 🔭 Deepening **PHP & Laravel**: **Filament** and **API integrations**
 - 🤝 Open to **new opportunities, freelance projects and collaborations**
 
 ---
@@ -50,11 +51,11 @@ My focus is **back-end development with Laravel**. Beyond coding, I enjoy mentor
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=php,js,html,css,py,cs&perline=6" alt="Languages" />
+<img src="https://skillicons.dev/icons?i=rust,php,js,dart,html,css,py,cs&perline=8" alt="Languages" />
 
 **Frameworks & Databases**
 
-<img src="https://skillicons.dev/icons?i=laravel,tailwind,mysql&perline=3" alt="Frameworks and databases" />
+<img src="https://skillicons.dev/icons?i=laravel,tailwind,flutter,mysql&perline=4" alt="Frameworks and databases" />
 
 **Tools**
 
@@ -66,6 +67,28 @@ My focus is **back-end development with Laravel**. Beyond coding, I enjoy mentor
 
 ## 🚀 Projects
 
+### 🦀 Current focus
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <b><a href="https://github.com/Timba1329/Git-Rustle">⚙️ Git-Rustle</a></b><br/>
+      A fast, native Git client for Windows: commit graph, staging by hunk/line, conflict editor, worktrees, LFS and self-update.<br/><br/>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+      <img src="https://img.shields.io/badge/egui-0D1117?style=flat-square" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
+    </td>
+    <td width="50%" valign="top">
+      <b>🏎️ Redline</b><br/>
+      A 3D racing and drifting game, currently in development.<br/><br/>
+      <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
+      <img src="https://img.shields.io/badge/3D%20game-FF2D20?style=flat-square" />
+    </td>
+  </tr>
+</table>
+
+### 🔒 Private projects
+
 > 🔒 These projects are currently private. Here's a look at what I've been building.
 
 <table>
@@ -74,13 +97,11 @@ My focus is **back-end development with Laravel**. Beyond coding, I enjoy mentor
       <img src="assets/ticket-system.svg" alt="Ticket System" />
       <br/><b>🎫 Ticket System</b><br/>
       A customizable and efficient ticketing system to streamline issue management.
-      <!-- Voeg hier je tech-badges toe, bv: <br/><img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" /> -->
     </td>
     <td width="50%" align="center">
       <img src="assets/dartscores.svg" alt="DartScores App" />
       <br/><b>🎯 DartScores App</b><br/>
       An engaging dart scoring app with live score updates and detailed player statistics.
-      <!-- Tech-badges -->
     </td>
   </tr>
   <tr>
@@ -88,13 +109,11 @@ My focus is **back-end development with Laravel**. Beyond coding, I enjoy mentor
       <img src="assets/hearing-test.svg" alt="Hearing Test" />
       <br/><b>👂 Hearing Test</b><br/>
       A tailored web application for conducting and analyzing hearing tests.
-      <!-- Tech-badges -->
     </td>
     <td width="50%" align="center">
       <img src="assets/portfolio-websites.svg" alt="Portfolio Websites" />
       <br/><b>🌐 Portfolio Websites</b><br/>
       Elegant and responsive portfolio websites to showcase professional achievements.
-      <!-- Tech-badges -->
     </td>
   </tr>
 </table>
