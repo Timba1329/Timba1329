@@ -64,7 +64,7 @@ My focus is **back-end development with Laravel**. Beyond coding, I enjoy mentor
 <br/>
 
 <img src="https://img.shields.io/badge/Git--Rustle-000000?style=for-the-badge&logo=rust&logoColor=white" alt="Git-Rustle" />
-<img src="https://img.shields.io/badge/Rustbucket-B7410E?style=for-the-badge&logo=rust&logoColor=white" alt="Rustbucket" />
+<img src="https://img.shields.io/badge/RustRover-000000?style=for-the-badge&logo=rust&logoColor=white" alt="RustRover" />
 <img src="https://img.shields.io/badge/Git%20Extensions-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git Extensions" />
 <img src="https://img.shields.io/badge/HeidiSQL-1E5A8C?style=for-the-badge&logo=mariadb&logoColor=white" alt="HeidiSQL" />
 <img src="https://img.shields.io/badge/Laragon-0E83CD?style=for-the-badge" alt="Laragon" />
