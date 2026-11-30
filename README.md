@@ -61,11 +61,12 @@ My focus is **back-end development with Laravel**. Beyond coding, I enjoy mentor
 
 <img src="https://skillicons.dev/icons?i=git,docker,phpstorm,pycharm,androidstudio&perline=5" alt="Tools" />
 <br/>
-<img src="assets/icons/rustrover.svg" width="48" height="48" alt="RustRover" title="RustRover" />
-<img src="assets/icons/gitrustle.svg" width="48" height="48" alt="Git-Rustle" title="Git-Rustle" />
-<img src="assets/icons/gitextensions.svg" width="48" height="48" alt="Git Extensions" title="Git Extensions" />
-<img src="assets/icons/heidisql.svg" width="48" height="48" alt="HeidiSQL" title="HeidiSQL" />
-<img src="assets/icons/laragon.svg" width="48" height="48" alt="Laragon" title="Laragon" />
+<img src="assets/icons/rustrover.jpg" width="48" height="48" alt="RustRover" title="RustRover" />
+<img src="assets/icons/gitrustle.png" width="48" height="48" alt="Git-Rustle" title="Git-Rustle" />
+<img src="assets/icons/gitextensions.png" width="48" height="48" alt="Git Extensions" title="Git Extensions" />
+<img src="assets/icons/heidisql.jpg" width="48" height="48" alt="HeidiSQL" title="HeidiSQL" />
+<img src="assets/icons/datagrip.jpg" width="48" height="48" alt="DataGrip" title="DataGrip" />
+<img src="assets/icons/laragon.jpg" width="48" height="48" alt="Laragon" title="Laragon" />
 
 </div>
 
@@ -73,7 +74,6 @@ My focus is **back-end development with Laravel**. Beyond coding, I enjoy mentor
 
 ## 🚀 Projects
 
-### 🦀 Current focus
 
 <table>
   <tr>
@@ -89,37 +89,6 @@ My focus is **back-end development with Laravel**. Beyond coding, I enjoy mentor
       A 3D racing and drifting game, currently in development.<br/><br/>
       <img src="https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white" />
       <img src="https://img.shields.io/badge/3D%20game-FF2D20?style=flat-square" />
-    </td>
-  </tr>
-</table>
-
-### 🔒 Private projects
-
-> 🔒 These projects are currently private. Here's a look at what I've been building.
-
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="assets/ticket-system.svg" alt="Ticket System" />
-      <br/><b>🎫 Ticket System</b><br/>
-      A customizable and efficient ticketing system to streamline issue management.
-    </td>
-    <td width="50%" align="center">
-      <img src="assets/dartscores.svg" alt="DartScores App" />
-      <br/><b>🎯 DartScores App</b><br/>
-      An engaging dart scoring app with live score updates and detailed player statistics.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <img src="assets/hearing-test.svg" alt="Hearing Test" />
-      <br/><b>👂 Hearing Test</b><br/>
-      A tailored web application for conducting and analyzing hearing tests.
-    </td>
-    <td width="50%" align="center">
-      <img src="assets/portfolio-websites.svg" alt="Portfolio Websites" />
-      <br/><b>🌐 Portfolio Websites</b><br/>
-      Elegant and responsive portfolio websites to showcase professional achievements.
     </td>
   </tr>
 </table>
